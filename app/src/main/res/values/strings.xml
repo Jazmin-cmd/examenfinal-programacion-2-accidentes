@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Registro de Accidentes</string>
+
+    <!-- General -->
+    <string name="add_accident">Añadir Accidente</string>
+    <string name="edit_accident">Editar Accidente</string>
+    <string name="required_field">Este campo es obligatorio</string>
+    <string name="accident_deleted">Accidente eliminado</string>
+    <string name="undo">Deshacer</string>
+    <string name="camera_permission_required">Se necesita permiso de la cámara para tomar fotos.</string>
+    <string name="please_select_a_date">Por favor, selecciona una fecha.</string>
+    <string name="save">Guardar</string>
+    <string name="take_photo">Tomar Foto</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+    <!-- Empty State -->
+    <string name="no_accidents_reported_yet">Aún no hay accidentes reportados</string>
+    <string name="tap_the_button_to_add">Pulsa el botón para añadir un nuevo reporte.</string>
+
+    <!-- Accident Fields -->
+    <string name="full_name_official">Nombre Completo del Funcionario</string>
+    <string name="id_card">Cédula</string>
+    <string name="ips">IPS</string>
+    <string name="accident_date">Fecha de Accidente</string>
+    <string name="days_of_rest">Días de Reposo</string>
+    <string name="rest">Reposo</string>
+    <string name="seniority">Antigüedad</string>
+    <string name="private_insurance_coverage">Cobertura Seguro Privado</string>
+    <string name="emergency_contact">Contacto de Emergencia</string>
+
+</resources>
